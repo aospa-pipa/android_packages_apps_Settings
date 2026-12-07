@@ -6252,4 +6252,8 @@
     <string name="permit_access_hid" msgid="870824396872060949">"允许应用发现人体学接口设备 (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"如果您允许访问，恶意应用可能会重新编写人体学接口设备的程序，从而危及您的系统。例如，应用可以在未运行的情况下，模拟键盘或鼠标输入来控制您的系统。请先确保信任应用，再授予访问权限。"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"人机交互设备, HID, 访问权限, 设备"</string>
+    <string name="motion_sensors_title">运动传感器</string>
+    <string name="motion_sensors_app_info_summary">控制加速度计和陀螺仪访问权限</string>
+    <string name="allow_motion_sensors">允许使用运动传感器</string>
+    <string name="allow_motion_sensors_description">允许此应用读取加速度计和陀螺仪</string>
 </resources>

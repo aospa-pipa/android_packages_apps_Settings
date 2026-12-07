@@ -63,6 +63,7 @@ object SpecialAppAccessPageProvider : SettingsPageProvider {
                 MediaManagementAppsAppListProvider,
                 MediaRoutingControlAppListProvider,
                 ModifySystemSettingsAppListProvider,
+                MotionSensorsAppListProvider,
                 UseFullScreenIntentAppListProvider,
                 PictureInPictureListProvider,
                 InstallUnknownAppsListProvider,
