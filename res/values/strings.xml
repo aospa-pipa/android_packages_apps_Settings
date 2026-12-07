@@ -15807,4 +15807,8 @@
     <!-- Search keywords for Human interface device access setting -->
     <string name="keywords_access_hid">hid, human, access, device</string>
     <!-- Access HID end -->
+    <string name="motion_sensors_title">Motion sensors</string>
+    <string name="motion_sensors_app_info_summary">Control accelerometer and gyroscope access</string>
+    <string name="allow_motion_sensors">Allow motion sensors</string>
+    <string name="allow_motion_sensors_description">Allow this app to read the accelerometer and gyroscope</string>
 </resources>

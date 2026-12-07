@@ -228,10 +228,15 @@ public class AppInfoDashboardFragment extends DashboardFragment
         longBackgroundTasks.setPackageName(packageName);
         longBackgroundTasks.setParentFragment(this);
 
+        final MotionSensorsPreferenceController motionSensors =
+                use(MotionSensorsPreferenceController.class);
+        motionSensors.setParentFragment(this);
+
         final AdvancedAppInfoPreferenceCategoryController advancedAppInfo =
                 use(AdvancedAppInfoPreferenceCategoryController.class);
         advancedAppInfo.setChildren(Arrays.asList(writeSystemSettings, drawOverlay, pip,
-                externalSource, acrossProfiles, alarmsAndReminders, longBackgroundTasks));
+                externalSource, acrossProfiles, alarmsAndReminders, longBackgroundTasks,
+                motionSensors));
         advancedAppInfo.setAppEntry(mAppEntry);
 
         final AppLocalePreferenceController appLocale =
