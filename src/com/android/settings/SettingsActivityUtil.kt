@@ -24,6 +24,7 @@ import com.android.settings.applications.appinfo.DrawOverlayDetails
 import com.android.settings.applications.appinfo.ExternalSourcesDetails
 import com.android.settings.applications.appinfo.ManageExternalStorageDetails
 import com.android.settings.applications.appinfo.MediaManagementAppsDetails
+import com.android.settings.applications.appinfo.MotionSensorsDetails
 import com.android.settings.applications.appinfo.WriteSettingsDetails
 import com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureDetails
 import com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureSettings
@@ -37,6 +38,7 @@ import com.android.settings.spa.app.specialaccess.DisplayOverOtherAppsAppListPro
 import com.android.settings.spa.app.specialaccess.InstallUnknownAppsListProvider
 import com.android.settings.spa.app.specialaccess.MediaManagementAppsAppListProvider
 import com.android.settings.spa.app.specialaccess.ModifySystemSettingsAppListProvider
+import com.android.settings.spa.app.specialaccess.MotionSensorsAppListProvider
 import com.android.settings.spa.app.specialaccess.NfcTagAppsSettingsProvider
 import com.android.settings.spa.app.specialaccess.PictureInPictureListProvider
 import com.android.settings.spa.app.specialaccess.WifiControlAppListProvider
@@ -58,6 +60,8 @@ object SettingsActivityUtil {
                     DisplayOverOtherAppsAppListProvider.getAppInfoRoutePrefix(),
                 WriteSettingsDetails::class.qualifiedName to
                     ModifySystemSettingsAppListProvider.getAppInfoRoutePrefix(),
+                MotionSensorsDetails::class.qualifiedName to
+                    MotionSensorsAppListProvider.getAppInfoRoutePrefix(),
                 AlarmsAndRemindersDetails::class.qualifiedName to
                     AlarmsAndRemindersAppListProvider.getAppInfoRoutePrefix(),
                 ExternalSourcesDetails::class.qualifiedName to

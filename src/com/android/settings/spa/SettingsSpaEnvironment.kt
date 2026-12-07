@@ -41,6 +41,7 @@ import com.android.settings.spa.app.specialaccess.LongBackgroundTasksAppListProv
 import com.android.settings.spa.app.specialaccess.MediaManagementAppsAppListProvider
 import com.android.settings.spa.app.specialaccess.MediaRoutingControlAppListProvider
 import com.android.settings.spa.app.specialaccess.ModifySystemSettingsAppListProvider
+import com.android.settings.spa.app.specialaccess.MotionSensorsAppListProvider
 import com.android.settings.spa.app.specialaccess.NfcTagAppsSettingsProvider
 import com.android.settings.spa.app.specialaccess.PictureInPictureListProvider
 import com.android.settings.spa.app.specialaccess.SpecialAppAccessPageProvider
@@ -91,6 +92,7 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
                 TurnScreenOnAppsAppListProvider,
                 WriteSystemPreferencesAppListProvider,
                 UsageDataAppListProvider,
+                MotionSensorsAppListProvider,
             )
             .runIfHidAccessEnabled { plus(HidAccessAppListProvider) }
     }

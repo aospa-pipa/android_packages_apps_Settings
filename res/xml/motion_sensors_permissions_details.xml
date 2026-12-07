@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.settings.widget.FilterTouchesSwitchPreference
+        android:key="motion_sensors_switch"
+        android:title="@string/allow_motion_sensors"
+        android:summary="@string/allow_motion_sensors_description" />
+</PreferenceScreen>

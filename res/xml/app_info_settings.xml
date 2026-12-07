@@ -178,6 +178,12 @@
             settings:controller="com.android.settings.applications.appinfo.WriteSystemSettingsPreferenceController" />
 
         <Preference
+            android:key="motion_sensors"
+            android:title="@string/motion_sensors_title"
+            android:summary="@string/motion_sensors_app_info_summary"
+            settings:controller="com.android.settings.applications.appinfo.MotionSensorsPreferenceController" />
+
+        <Preference
             android:key="picture_in_picture"
             android:title="@string/picture_in_picture_app_detail_title"
             android:summary="@string/summary_placeholder"
