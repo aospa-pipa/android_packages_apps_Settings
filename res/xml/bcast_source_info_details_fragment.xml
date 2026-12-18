@@ -68,13 +68,13 @@
          android:summary="Music"
          />
 <!--
-     <SwitchPreference
+     <com.android.settings.widget.SettingsSwitchPreference
          android:key="broadcast_si_enable_metadata_sync"
          android:title="@string/bcast_enable_metadata_sync"
          android:defaultValue="false"
          settings:allowDividerAbove="true"/>
 -->
-     <SwitchPreference
+     <com.android.settings.widget.SettingsSwitchPreference
             android:key="broadcast_si_enable_audio_sync"
             android:title="@string/bcast_enable_audio_sync"
             android:defaultValue="false"   />

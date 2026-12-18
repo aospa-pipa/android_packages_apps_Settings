@@ -16,8 +16,6 @@
 
 package com.android.settings.widget;
 
-import static android.view.HapticFeedbackConstants.CLOCK_TICK;
-
 import static com.android.internal.jank.InteractionJankMonitor.CUJ_SETTINGS_SLIDER;
 
 import android.content.Context;
@@ -39,6 +37,7 @@ import androidx.preference.PreferenceViewHolder;
 
 import com.android.internal.jank.InteractionJankMonitor;
 import com.android.settingslib.RestrictedPreference;
+import com.android.settingslib.utils.HapticFeedbackUtils;
 
 /**
  * Based on android.preference.SeekBarPreference, but uses support preference as base.
@@ -299,11 +298,11 @@ public class SeekBarPreference extends RestrictedPreference
                 setProgress(progress, false);
                 switch (mHapticFeedbackMode) {
                     case HAPTIC_FEEDBACK_MODE_ON_TICKS:
-                        seekBar.performHapticFeedback(CLOCK_TICK);
+                        HapticFeedbackUtils.performSliderFeedback(seekBar);
                         break;
                     case HAPTIC_FEEDBACK_MODE_ON_ENDS:
                         if (progress == mMax || progress == mMin) {
-                            seekBar.performHapticFeedback(CLOCK_TICK);
+                            HapticFeedbackUtils.performSliderEdgeFeedback(seekBar);
                         }
                         break;
                 }

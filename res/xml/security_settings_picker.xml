@@ -73,17 +73,17 @@
         settings:isPreferenceVisible="false">
 
         <!-- available in pattern -->
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="visiblepattern"
             android:title="@string/lockpattern_settings_enable_visible_pattern_title" />
 
         <!-- available in pin -->
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="auto_pin_confirm"
             android:title="@string/lock_screen_auto_pin_confirm_title"
             android:summary="@string/lock_screen_auto_pin_confirm_summary" />
 
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="enhancedPinPrivacy"
             android:title="@string/lockpattern_settings_enhanced_pin_privacy_title"
             android:summary="@string/lockpattern_settings_enhanced_pin_privacy_summary" />
@@ -98,7 +98,7 @@
             android:entryValues="@array/lock_after_timeout_values" />
 
         <!-- available in pin/pattern/password -->
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="power_button_instantly_locks"
             android:title="@string/lockpattern_settings_enable_power_button_instantly_locks" />
     </PreferenceCategory>

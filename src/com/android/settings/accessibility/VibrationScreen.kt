@@ -127,6 +127,7 @@ open class VibrationScreen : PreferenceScreenMixin, PreferenceAvailabilityProvid
                     R.string.toggle_keyboard_vibration_intensity_purpose,
                     MAIN_SWITCH_KEY,
                 )
+                +PreferenceVibrationSwitchPreference(context)
             }
         }
 

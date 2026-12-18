@@ -2692,6 +2692,8 @@
     <string name="accessibility_ring_vibration_title" msgid="4689811297654320885">"響鈴震動"</string>
     <string name="accessibility_notification_vibration_title" msgid="6205679908785776478">"通知震動"</string>
     <string name="accessibility_touch_vibration_title" msgid="533931451319110741">"觸覺回饋"</string>
+    <string name="accessibility_preference_vibration_title">"設定觸覺回饋"</string>
+    <string name="toggle_preference_vibration_enabled_purpose">"為設定中的開關和滑桿啟用震動回饋"</string>
     <string name="accessibility_service_primary_switch_title" msgid="437610853412159406">"啟用「<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>」"</string>
     <string name="accessibility_service_primary_open_title" msgid="8655108684769091154">"開啟「<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>」"</string>
     <string name="accessibility_service_auto_added_qs_tooltip_content" msgid="2941824314912928072">"系統已將「<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>」應用程式加入「快速設定」選單。只要向下滑動就能隨時開啟或關閉。"</string>

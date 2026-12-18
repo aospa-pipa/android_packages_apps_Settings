@@ -41,7 +41,7 @@
             android:entries="@array/ring_vibration_pattern_entries"
             android:entryValues="@array/ring_vibration_pattern_values"/>
 
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="apply_ramping_ringer"
             android:title="@string/vibrate_when_ringing_option_ramping_ringer"
             app:keywords="@string/keywords_ramping_ringer_vibration"
@@ -89,7 +89,7 @@
             app:keywords="@string/keywords_media_vibration"
             app:controller="com.android.settings.accessibility.MediaVibrationIntensityPreferenceController" />
 
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="keyboard_vibration_enabled"
             android:title="@string/accessibility_keyboard_vibration_title"
             app:keywords="@string/keywords_keyboard_vibration"
@@ -100,6 +100,12 @@
             android:title="@string/accessibility_keyboard_vibration_title"
             app:keywords="@string/keywords_keyboard_vibration"
             app:controller="com.android.settings.accessibility.KeyboardVibrationIntensitySliderPreferenceController" />
+
+        <com.android.settings.widget.SettingsSwitchPreference
+            android:key="toggle_preference_vibration_enabled"
+            android:title="@string/accessibility_preference_vibration_title"
+            app:keywords="@string/keywords_preference_vibration"
+            app:controller="com.android.settings.accessibility.PreferenceVibrationTogglePreferenceController" />
 
     </PreferenceCategory>
 

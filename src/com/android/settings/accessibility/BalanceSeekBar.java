@@ -16,8 +16,6 @@
 
 package com.android.settings.accessibility;
 
-import static android.view.HapticFeedbackConstants.CLOCK_TICK;
-
 import static com.android.settings.Utils.isNightMode;
 
 import android.annotation.StringRes;
@@ -37,6 +35,7 @@ import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
 import com.android.settings.Utils;
+import com.android.settingslib.utils.HapticFeedbackUtils;
 
 /**
  * A custom seekbar for the balance setting.
@@ -80,7 +79,7 @@ public class BalanceSeekBar extends SeekBar {
                 }
                 if (progress != mLastProgress) {
                     if (progress == mCenter || progress == getMin() || progress == getMax()) {
-                        seekBar.performHapticFeedback(CLOCK_TICK);
+                        HapticFeedbackUtils.performSliderEdgeFeedback(seekBar);
                     }
                     mLastProgress = progress;
                 }

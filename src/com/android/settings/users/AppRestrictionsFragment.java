@@ -56,12 +56,13 @@ import androidx.preference.Preference.OnPreferenceChangeListener;
 import androidx.preference.Preference.OnPreferenceClickListener;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceViewHolder;
-import androidx.preference.SwitchPreferenceCompat;
 import androidx.preference.TwoStatePreference;
 
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 import com.android.settings.Utils;
+import com.android.settings.widget.SettingsSwitchPreference;
+import com.android.settingslib.utils.HapticFeedbackUtils;
 import com.android.settingslib.users.AppRestrictionsHelper;
 
 import java.util.ArrayList;
@@ -141,7 +142,7 @@ public class AppRestrictionsFragment extends SettingsPreferenceFragment implemen
         }
     };
 
-    static class AppRestrictionsPreference extends SwitchPreferenceCompat {
+    static class AppRestrictionsPreference extends SettingsSwitchPreference {
         private boolean hasSettings;
         private OnClickListener listener;
         private ArrayList<RestrictionEntry> restrictions;
@@ -209,7 +210,11 @@ public class AppRestrictionsFragment extends SettingsPreferenceFragment implemen
                 toggle.setOnCheckedChangeListener(new OnCheckedChangeListener() {
                     @Override
                     public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                            final boolean hapticsWereEnabled = HapticFeedbackUtils
+                                    .isPreferenceVibrationEnabled(buttonView.getContext());
                         listener.onClick(toggle);
+                            HapticFeedbackUtils.performToggleFeedback(buttonView,
+                                    hapticsWereEnabled);
                     }
                 });
             }
@@ -746,7 +751,7 @@ public class AppRestrictionsFragment extends SettingsPreferenceFragment implemen
             Preference p = null;
             switch (entry.getType()) {
             case RestrictionEntry.TYPE_BOOLEAN:
-                p = new SwitchPreferenceCompat(getPrefContext());
+                p = new com.android.settings.widget.SettingsSwitchPreference(getPrefContext());
                 p.setTitle(entry.getTitle());
                 p.setSummary(entry.getDescription());
                 ((TwoStatePreference) p).setChecked(entry.getSelectedState());

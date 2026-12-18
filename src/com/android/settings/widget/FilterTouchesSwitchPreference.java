@@ -20,13 +20,12 @@ import android.util.AttributeSet;
 import android.view.View;
 
 import androidx.preference.PreferenceViewHolder;
-import androidx.preference.SwitchPreferenceCompat;
 
 /**
  *  This widget with enabled filterTouchesWhenObscured attribute use to replace
- *  the {@link SwitchPreferenceCompat} in the Special access app pages for security.
+ *  the {@link SettingsSwitchPreference} in the Special access app pages for security.
  */
-public class FilterTouchesSwitchPreference extends SwitchPreferenceCompat {
+public class FilterTouchesSwitchPreference extends SettingsSwitchPreference {
 
     public FilterTouchesSwitchPreference(Context context, AttributeSet attrs, int defStyleAttr,
             int defStyleRes) {
@@ -54,4 +53,5 @@ public class FilterTouchesSwitchPreference extends SwitchPreferenceCompat {
             rootView.setFilterTouchesWhenObscured(true);
         }
     }
+
 }

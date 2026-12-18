@@ -17,11 +17,11 @@
 package com.android.settings.accessibility.audioadjustment.ui
 
 import android.content.Context
-import android.view.HapticFeedbackConstants.CLOCK_TICK
 import android.view.View
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.Utils
+import com.android.settingslib.utils.HapticFeedbackUtils
 import com.android.settings.accessibility.audioadjustment.data.AudioBalanceDataStore
 import com.android.settings.accessibility.audioadjustment.data.AudioBalanceDataStore.Companion.BALANCE_CENTER_VALUE
 import com.android.settings.accessibility.audioadjustment.data.AudioBalanceDataStore.Companion.BALANCE_MAX_VALUE
@@ -95,7 +95,7 @@ class AudioBalancePreference(context: Context) :
             slider.value = BALANCE_CENTER_VALUE.toFloat()
 
             if (!isSnappedToCenter) {
-                slider.performHapticFeedback(CLOCK_TICK)
+                HapticFeedbackUtils.performSliderEdgeFeedback(slider)
                 isSnappedToCenter = true
             }
         } else {

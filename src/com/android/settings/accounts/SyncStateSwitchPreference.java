@@ -26,13 +26,12 @@ import android.view.View;
 import android.widget.TextView;
 
 import androidx.preference.PreferenceViewHolder;
-import androidx.preference.SwitchPreferenceCompat;
-
 import com.android.settings.R;
+import com.android.settings.widget.SettingsSwitchPreference;
 import com.android.settingslib.widget.AnimatedImageView;
 import com.android.settingslib.widget.SettingsThemeHelper;
 
-public class SyncStateSwitchPreference extends SwitchPreferenceCompat {
+public class SyncStateSwitchPreference extends SettingsSwitchPreference {
 
     private boolean mIsActive = false;
     private boolean mIsPending = false;

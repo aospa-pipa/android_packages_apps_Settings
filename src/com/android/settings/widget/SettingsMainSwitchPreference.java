@@ -33,6 +33,7 @@ import com.android.settings.widget.SettingsMainSwitchBar.OnBeforeCheckedChangeLi
 import com.android.settingslib.RestrictedPreferenceHelper;
 import com.android.settingslib.RestrictedPreferenceHelperProvider;
 import com.android.settingslib.core.instrumentation.SettingsJankMonitor;
+import com.android.settingslib.utils.HapticFeedbackUtils;
 import com.android.settingslib.widget.GroupSectionDividerMixin;
 
 import java.util.ArrayList;
@@ -145,6 +146,9 @@ public class SettingsMainSwitchPreference extends TwoStatePreference implements
     public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
         super.setChecked(isChecked);
         SettingsJankMonitor.detectToggleJank(getKey(), buttonView);
+        if (buttonView.isPressed()) {
+            HapticFeedbackUtils.performToggleFeedback(buttonView);
+        }
     }
 
     /**

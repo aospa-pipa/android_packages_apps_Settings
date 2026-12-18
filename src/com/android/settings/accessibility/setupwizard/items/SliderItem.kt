@@ -19,7 +19,6 @@ package com.android.settings.accessibility.setupwizard.items
 import android.annotation.IntDef
 import android.content.Context
 import android.util.AttributeSet
-import android.view.HapticFeedbackConstants.CLOCK_TICK
 import android.view.KeyEvent
 import android.view.View
 import android.view.ViewGroup
@@ -27,6 +26,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import android.widget.Button
 import android.widget.ImageView
 import com.android.settings.R
+import com.android.settingslib.utils.HapticFeedbackUtils
 import com.google.android.material.slider.LabelFormatter
 import com.google.android.material.slider.Slider
 import com.google.android.material.slider.TickVisibilityMode
@@ -396,10 +396,10 @@ class SliderItem : Item {
         if (newValue != sliderValue) {
             sliderValue = newValue
             when (hapticFeedbackMode) {
-                HAPTIC_FEEDBACK_MODE_ON_TICKS -> slider.performHapticFeedback(CLOCK_TICK)
+                HAPTIC_FEEDBACK_MODE_ON_TICKS -> HapticFeedbackUtils.performSliderFeedback(slider)
                 HAPTIC_FEEDBACK_MODE_ON_ENDS -> {
                     if (sliderValue == max || sliderValue == min) {
-                        slider.performHapticFeedback(CLOCK_TICK)
+                        HapticFeedbackUtils.performSliderEdgeFeedback(slider)
                     }
                 }
             }

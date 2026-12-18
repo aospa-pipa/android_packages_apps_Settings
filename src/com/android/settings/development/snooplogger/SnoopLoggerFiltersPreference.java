@@ -19,12 +19,12 @@ package com.android.settings.development.snooplogger;
 import android.content.Context;
 import android.os.SystemProperties;
 
-import androidx.preference.SwitchPreferenceCompat;
+import com.android.settings.widget.SettingsSwitchPreference;
 
 /**
  * Bluetooth Snoop Logger Filters Preference
  */
-public class SnoopLoggerFiltersPreference extends SwitchPreferenceCompat {
+public class SnoopLoggerFiltersPreference extends SettingsSwitchPreference {
 
     private final String mKey;
     private static final String TAG = "SnoopLoggerFiltersPreference";

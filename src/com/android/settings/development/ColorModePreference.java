@@ -24,14 +24,13 @@ import android.os.Looper;
 import android.util.AttributeSet;
 import android.view.Display;
 
-import androidx.preference.SwitchPreferenceCompat;
-
 import com.android.settingslib.R;
+import com.android.settings.widget.SettingsSwitchPreference;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class ColorModePreference extends SwitchPreferenceCompat implements DisplayListener {
+public class ColorModePreference extends SettingsSwitchPreference implements DisplayListener {
 
     private DisplayManager mDisplayManager;
     private Display mDisplay;

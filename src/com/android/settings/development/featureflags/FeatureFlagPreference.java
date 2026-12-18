@@ -19,9 +19,9 @@ package com.android.settings.development.featureflags;
 import android.content.Context;
 import android.util.FeatureFlagUtils;
 
-import androidx.preference.SwitchPreferenceCompat;
+import com.android.settings.widget.SettingsSwitchPreference;
 
-public class FeatureFlagPreference extends SwitchPreferenceCompat {
+public class FeatureFlagPreference extends SettingsSwitchPreference {
 
     private final String mKey;
     private final boolean mIsPersistent;

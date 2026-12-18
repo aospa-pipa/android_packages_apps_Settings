@@ -32,7 +32,7 @@
             android:title="@string/physical_keyboard_title"
             android:summary="@string/summary_placeholder"/>
 
-        <SwitchPreferenceCompat
+        <com.android.settings.widget.SettingsSwitchPreference
             android:key="ime_switcher_button_in_navbar_enabled"
             android:title="@string/ime_switcher_button_in_navbar_title"
             android:summary="@string/ime_switcher_button_in_navbar_summary"
@@ -60,7 +60,7 @@
             settings:controller="com.android.settings.language.UserDictionaryPreferenceController" />
     </PreferenceCategory>
 
-    <SwitchPreferenceCompat
+    <com.android.settings.widget.SettingsSwitchPreference
         android:key="vibrate_input_devices"
         android:title="@string/vibrate_input_devices"
         android:summary="@string/vibrate_input_devices_summary"

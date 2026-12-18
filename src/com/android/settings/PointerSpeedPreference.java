@@ -16,8 +16,6 @@
 
 package com.android.settings;
 
-import static android.view.HapticFeedbackConstants.CLOCK_TICK;
-
 import static com.android.internal.jank.InteractionJankMonitor.CUJ_SETTINGS_SLIDER;
 
 import android.content.ContentResolver;
@@ -34,6 +32,7 @@ import android.view.View;
 import android.widget.SeekBar;
 
 import com.android.internal.jank.InteractionJankMonitor;
+import com.android.settingslib.utils.HapticFeedbackUtils;
 
 public class PointerSpeedPreference extends SeekBarDialogPreference implements
         SeekBar.OnSeekBarChangeListener {
@@ -87,7 +86,7 @@ public class PointerSpeedPreference extends SeekBarDialogPreference implements
             mIm.tryPointerSpeed(progress + InputSettings.MIN_POINTER_SPEED);
         }
         if (progress != mLastProgress) {
-            seekBar.performHapticFeedback(CLOCK_TICK);
+            HapticFeedbackUtils.performSliderFeedback(seekBar);
             mLastProgress = progress;
         }
     }

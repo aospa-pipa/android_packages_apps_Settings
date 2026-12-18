@@ -16,8 +16,6 @@
 
 package com.android.settings.widget;
 
-import static android.view.HapticFeedbackConstants.CLOCK_TICK;
-
 import android.content.Context;
 import android.graphics.Rect;
 import android.os.Bundle;
@@ -32,6 +30,8 @@ import android.widget.SeekBar;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import androidx.customview.widget.ExploreByTouchHelper;
+
+import com.android.settingslib.utils.HapticFeedbackUtils;
 
 import java.util.List;
 
@@ -123,7 +123,7 @@ public class LabeledSeekBar extends SeekBar {
                 sendClickEventForAccessibility(progress);
             }
             if (progress != mLastProgress) {
-                seekBar.performHapticFeedback(CLOCK_TICK);
+                HapticFeedbackUtils.performSliderFeedback(seekBar);
                 mLastProgress = progress;
             }
         }

@@ -99,6 +99,7 @@ open class VibrationIntensityScreen : PreferenceScreenMixin, PreferenceAvailabil
                     R.string.keyboard_vibration_enabled_purpose,
                 )
                 +KeyboardVibrationIntensitySliderPreference(context)
+                +PreferenceVibrationSwitchPreference(context)
             }
         }
 
